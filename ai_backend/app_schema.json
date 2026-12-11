@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "note": "Screens the AI Commander may open. It only navigates the app; it cannot start processes or move the robot.",
+  "screens": {
+    "launcher": {
+      "description": "ROS process launcher: simulation mode, start/stop Gazebo, AMCL, navigation, RViz and YOLO, with their consoles",
+      "fields": {}
+    },
+    "camera": {
+      "description": "Live camera preview from the external camera, the robot camera, or the YOLO pose view",
+      "fields": {
+        "source": {"type": "enum", "values": ["external", "robot", "yolo"]}
+      }
+    },
+    "activity": {
+      "description": "Live activity detection: current walking/running/standing result and the 30-second standing timer",
+      "fields": {}
+    },
+    "activity_log": {
+      "description": "Walking and running notifications from this run and saved history",
+      "fields": {}
+    },
+    "status": {
+      "description": "System status: ROS connection, process states, database and AI server health",
+      "fields": {}
+    },
+    "map": {
+      "description": "2D occupancy map with the robot position and the planned path",
+      "fields": {}
+    },
+    "analytics": {
+      "description": "Analytics dashboard: daily activity counts, tracks, alerts, patrol and observation statistics",
+      "fields": {
+        "date": {"type": "date"}
+      }
+    },
+    "records": {
+      "description": "Historical activity records table from the database, searchable and filterable",
+      "fields": {
+        "activity_type": {"type": "enum", "values": ["standing", "walking", "running"]},
+        "camera_source": {"type": "enum", "values": ["external", "robot"]},
+        "date": {"type": "date"},
+        "track": {"type": "text", "max_length": 80}
+      }
+    }
+  }
+}

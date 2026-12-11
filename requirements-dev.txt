@@ -1,0 +1,4 @@
+# Tests: pip install -r requirements-dev.txt
+-r backend/requirements.txt
+-r ai_backend/requirements.txt
+pytest>=8

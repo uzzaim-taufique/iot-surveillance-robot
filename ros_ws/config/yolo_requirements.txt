@@ -1,0 +1,8 @@
+# Packages for ~/surveillance_ws/.venv_yolo (created by scripts/setup_wsl.sh with
+# --system-site-packages so rclpy and cv_bridge come from ROS 2 Jazzy).
+# CPU-only torch keeps the download small; the monitors run YOLO on the CPU.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+ultralytics>=8.3
+-c yolo_constraints.txt

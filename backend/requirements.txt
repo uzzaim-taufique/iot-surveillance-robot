@@ -1,0 +1,5 @@
+# Analytics API: pip install -r backend/requirements.txt
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30
+psycopg2-binary>=2.9.9
+pydantic>=2.7,<3
